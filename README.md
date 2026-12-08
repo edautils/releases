@@ -7,7 +7,7 @@ integration and RTL hierarchy manipulation, testbench and register-model generat
 
 - Downloads: https://edautils.ai/
 - Documentation: https://edautils.com/ (AI SDK: https://edautils.ai/)
-- Latest release: [RELEASE_20261115](../../releases/tag/RELEASE_20261115)
+- Latest release: [RELEASE_20261118](../../releases/tag/RELEASE_20261118)
 - Support: help@edautils.com
 
 ## Install and run
@@ -23,36 +23,12 @@ licence; commercial licences from help@edautils.com.
 
 ## Tools in this release
 
-### IP-XACT GUI (Linux) (`designplayer-gui-linux`)
+### edautils-expert-systems (`edautils-expert-systems`)
 
-Complete GUI tool to create/modify IP-XACT files with intuitive interface
+Rule-based CDC, RDC and Lint Expert Systems: for every violation a CDC, RDC or Lint tool reports, a verdict (FIX_RTL, WAIVE as a proposal that needs your written reference, FIX_CONSTRAINT or NEEDS_REVIEW) with the rule that fired and its derivation, decided from the elaborated design, the SDC, the designer's intent file and your company methodology. Reads native, Synopsys VC and Siemens Questa report layouts. Independent bundle: works with or without the EDAUtils AI SDK and the FECAD flow, installs its own Python and yosys into a local directory (or system-wide), ships examples with goldens and an evaluation licence.
 
-- Asset: `DesignPlayer-linux.x86_64-20261115.tar.gz` on the release page
-- Download page: https://edautils.ai/download?tool=IpXactGuiLinux
-- Documentation: https://edautils.com/
+Keywords: CDC analysis, RDC analysis, lint waiver, clock domain crossing, reset domain crossing, CDC sign-off, rule based expert system, VC CDC report analysis, Questa CDC report analysis, SpyGlass lint analysis, CDC waiver proposal, EDA expert system, free CDC tool
 
-### IP-XACT GUI (Windows) (`designplayer-gui-windows`)
-
-Complete GUI tool to create/modify IP-XACT files with intuitive interface
-
-- Asset: `DesignPlayer-win32.x86_64-20261115.zip` on the release page
-- Download page: https://edautils.ai/download?tool=IpXactGuiWindows
-- Documentation: https://edautils.com/
-
-### EDAUtils GK (Gate Keeper) (`edautils-gk`)
-
-Gated continuous integration, test and delivery for SoC design teams: developers and AI agents turn in changes instead of pushing, every change is checked on your batch farm before it reaches the golden repository, and failing changes are isolated and returned with the reason. Works with LSF or SLURM. Install with the bundled install.sh; requires the site's Python (3.11+ on the GK server host, 3.6+ on developer desks) and git 2.30+. Ships a 90-day evaluation licence.
-
-Keywords: gated CI for SoC, continuous integration, pre-merge checks, LSF, SLURM, RTL regression gating
-
-- Asset: `edautils-gk-0.1.0-20261115.tar.gz` on the release page
-- Download page: https://edautils.ai/download?tool=EdautilsGk
-- Documentation: https://edautils.com/
-
-### FECAD Flow (`fecadflow-bin`)
-
-Flow automation framework for RTL simulation, synthesis, static checks, equivalence checking and DV regression across an IP hierarchy. Standalone Linux executables, no Python installation required.
-
-- Asset: `fecadflow-bin-20261115.tar.gz` on the release page
-- Download page: https://edautils.ai/download?tool=FECADFlowBinaries
-- Documentation: https://edautils.com/
+- Asset: `edautils-expert-systems-20261118.tar.gz` on the release page
+- Download page: https://edautils.ai/download?tool=EdautilsExpertSystems
+- Documentation: https://edautils.ai/expert-systems.html
